@@ -246,7 +246,7 @@
                         <div class="container pt-5 pb-4 text-center">
   <div class="row justify-content-center">
     <div class="">
-      <img class="img-fluid" src="/assets/tyneham-dvd-cover.webp" alt="Tyneham Remembered DVD and Digital Download cover" fetchpriority="high" width="300" height="288">
+      <img sizes="(max-width: 991px) 100vw, (max-width: 1399px) 66vw, 720px" class="img-fluid" src="/assets/tyneham-dvd-cover.webp" alt="Tyneham Remembered DVD and Digital Download cover" fetchpriority="high" width="300" height="288">
       <h1 class="display-4 fw-bold text-secondary mt-4 mb-3">
         The Real Story of Tyneham: Told by the Villagers Themselves
       </h1>
@@ -267,6 +267,9 @@
     <p class="fs-5 fst-italic mt-3 mx-auto text-white" style="max-width: 60ch;">
       Watch the opening of the documentary, featuring the last residents of Tyneham speaking in their own words.
     </p>
+    <a href="#order" class="btn btn-warning btn-lg mt-2 px-4 fw-semibold">
+      Get the full documentary &rarr;
+    </a>
   </div>
 </div>
 
@@ -294,15 +297,38 @@
     <div class="row justify-content-center">
       <div class="col-lg-8">
 
-        <h2 class="display-6 fw-bold text-center mb-4">Available as physical DVD or instant HD digital download</h2>
+        <h2 class="display-6 fw-bold text-center mb-4">Watch it now, or keep it on a disc</h2>
 
-        <p class="fs-5 text-center mb-5">
-          The <strong>HD Digital Download</strong> gives you the best picture quality (full 1080p) and instant access, and you can watch it on any device: phone, tablet, laptop or smart TV. It also costs less and avoids shipping.<br><br>
-          If you would rather have something to keep, the <strong>physical DVD</strong> makes a good gift.<br><br>
-          <strong>Every purchase helps pay for the upkeep of this website.</strong>
+        <p class="fs-5 text-center mb-4">
+          <strong>The HD Digital Download</strong> is the full 1080p documentary, delivered instantly after payment, and watchable on any device — phone, tablet, laptop or smart TV.<br><br>
+          Every purchase helps keep this website alive. <strong>The last survivors of Tyneham have all died</strong>, so this is a one-time capture of a vanished village.
         </p>
 
         <div class="row g-4 justify-content-center">
+          <!-- Digital Card (recommended) -->
+          <div class="col-md-6">
+            <div class="card h-100 shadow-sm border-0 border-success">
+              <div class="card-header bg-success text-white text-center py-2">
+                Instant Download
+              </div>
+              <div class="card-body text-center p-4">
+                <span class="badge bg-primary mb-2" style="letter-spacing:.04em;">RECOMMENDED</span>
+                <h4 class="card-title fw-bold">HD Digital Download</h4>
+                <p class="card-text text-muted mb-4">
+                  Instant Full HD download<br>
+                  Watch straight away on any device<br>
+                  No waiting for a disc to arrive
+                </p>
+                <div class="price fs-3 fw-bold text-success mb-4">£10.99</div>
+                <small class="text-muted d-block mb-3">Instant after payment</small>
+                <button class="btn btn-success btn-lg w-100" onclick="buyNow('digital')">
+                  Buy Digital Now
+                </button>
+                <small class="text-muted d-block mt-2">Secure checkout · Square / Payhip</small>
+              </div>
+            </div>
+          </div>
+
           <!-- DVD Card -->
           <div class="col-md-6">
             <div class="card h-100 shadow-sm border-0">
@@ -312,44 +338,23 @@
               <div class="card-body text-center p-4">
                 <h4 class="card-title fw-bold">Physical DVD</h4>
                 <p class="card-text text-muted mb-4">
-                  One-disc edition delivered to your door<br>
-                  Good as a collectible or gift
+                  One-disc edition<br>
+                  Good as a keepsake
                 </p>
                 <div class="price fs-3 fw-bold text-primary mb-4">£15.49</div>
-                <small class="text-muted">includes UK postage & packing</small>
-                <button class="btn btn-primary btn-lg w-100 mt-3" onclick="buyNow('standard')">
+                <small class="text-muted d-block mb-3">Includes UK postage &amp; packing</small>
+                <button class="btn btn-primary btn-lg w-100" onclick="buyNow('standard')">
                   Buy DVD Now
                 </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Digital Card -->
-          <div class="col-md-6">
-            <div class="card h-100 shadow-sm border-0 border-success">
-              <div class="card-header bg-success text-white text-center py-2">
-                Instant Download
-              </div>
-              <div class="card-body text-center p-4">
-                <h4 class="card-title fw-bold">HD Digital Download</h4>
-                <p class="card-text text-muted mb-4">
-                  Instant Full HD download<br>
-                  Watch straight away on any device<br>
-                  No waiting for a disc to arrive
-                </p>
-                <div class="price fs-3 fw-bold text-success mb-4">£10.99</div>
-                <button class="btn btn-success btn-lg w-100 mt-3" onclick="buyNow('digital')">
-                  Buy Digital Now
-                </button>
+                <small class="text-muted d-block mt-2">Secure checkout · Square</small>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="text-center mt-5">
-          <p class="text-muted small">
-            Secure payment via Square (DVD) or Payhip (Digital).<br>
-            Digital downloads delivered instantly after payment.
+        <div class="text-center mt-4">
+          <p class="text-muted small mb-0">
+            Every purchase supports the upkeep of this website — and the only way to keep this village's story alive.
           </p>
         </div>
 
